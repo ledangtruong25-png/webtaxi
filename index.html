@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxi ĐắkMill - Đặt Xe Nhanh Chóng tại ĐẮkMill, Đắc Nông </title>
+    <!-- Tải Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cấu hình Tailwind cho màu sắc và font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#00B060',
+                        'secondary-dark': '#1F2937',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Đảm bảo font Inter được tải -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="./style.css">
+   <style>
+        
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-secondary-dark">
+
+     <!-- Phần Tại Sao Chọn Chúng Tôi (Features) -->
+    <section id="dich-vu" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-secondary-dark mb-10">TẠI SAO CHỌN TAXI DAKMIL CỦA CHÚNG TÔI?</h2>
+             <div class="text-4xl font-extrabold text-secondary-dark mb-10">
+                <div class="container">
+                    <p><span class="size-small font-bold">Tổng Đài:</span> <a href="tel:0123456789" class="size-small hover:text-primary-green transition">028 7300 0000</a></p>
+                    <p><span class="size-small font-bold">Email:</span> <a href="mailto:contact@taxidakmil.vn" class="size-small hover:text-primary-green transition">contact@taxidakmil.vn</a></p>
+                </div>    
+                    <p><span class="size-small font-bold">Địa chỉ:</span><span class="size-small">123 LE DANG TRUONG, HUYEN DAKMIL, DAKNONG</span> </p>
+             </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Tính Nhanh Chóng -->
+                <div class="p-6 rounded-xl bg-primary-green/10 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-primary-green mb-3 mx-auto">
+                        <svg class="w-10 h-10 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Đón Khách Tức Thì</h3>
+                    <p class="text-gray-600 text-sm">Thời gian chờ đợi dưới 5 phút trong khu vực Quận 1.</p>
+                </div>
+
+                <!-- An Toàn & Đáng Tin Cậy -->
+                <div class="p-6 rounded-xl bg-primary-green/10 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-primary-green mb-3 mx-auto">
+                        <svg class="w-10 h-10 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a1.002 1.002 0 01.171.696.999.999 0 00-.733.918 10 10 0 10.231 16.593"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Lái Xe Chuyên Nghiệp</h3>
+                    <p class="text-gray-600 text-sm">Đội ngũ tài xế được đào tạo kỹ lưỡng, kinh nghiệm.</p>
+                </div>
+
+                <!-- Giá Cả Minh Bạch -->
+                <div class="p-6 rounded-xl bg-primary-green/10 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-primary-green mb-3 mx-auto">
+                        <svg class="w-10 h-10 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 16v-1m-4-10H3.5M20.5 10H16m0 0V8m0 2v2m0 10a11.955 11.955 0 01-8.138 2.599M12 22a9 9 0 100-18 9 9 0 000 18z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Giá Cước Rõ Ràng</h3>
+                    <p class="text-gray-600 text-sm">Không phụ phí ẩn. Thanh toán linh hoạt qua nhiều hình thức.</p>
+                </div>
+
+                <!-- Hỗ Trợ 24/7 -->
+                <div class="p-6 rounded-xl bg-primary-green/10 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-primary-green mb-3 mx-auto">
+                        <svg class="w-10 h-10 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8l2-2m0 0l2-2M18 6L6 18M6 6l2-2m0 0l2-2m-2 2L4 4m6 10l-2 2m0 0l-2 2m2-2l2-2"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Tổng Đài 24/7</h3>
+                    <p class="text-gray-600 text-sm">Luôn sẵn sàng phục vụ bất kể ngày hay đêm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần Khu Vực Phục Vụ -->
+    <section id="khu-vuc" class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-primary-green mb-6">KHU VỰC PHỤC VỤ TRỌNG ĐIỂM</h2>
+            <p class="text-lg text-secondary-dark mb-12 max-w-3xl mx-auto">
+                Chúng tôi chuyên cung cấp dịch vụ taxi nhanh chóng và đáng tin cậy tại trung tâm và các tỉnh thành phố lân cận.
+            </p>
+
+            <div class="bg-white p-8 rounded-xl shadow-2xl inline-block max-w-full lg:max-w-2xl">
+                <h3 class="text-3xl font-bold mb-4 text-secondary-dark">DAKMIL - TP BUÔN MÊ THUẬT - GIA NGHĨA - DAKSONG - DAKLAK</h3>
+                <p class="text-gray-600 mb-6">
+                    Phục vụ các địa điểm nổi bật như: bảo tàng cà phê Buôn Mê Thuật, Bệnh viện Thiện Hạnh Buôn Mê Thuật, đưa đón dâu Daknong...
+                <!-- Hình ảnh Bản đồ minh họa (Placeholder) -->
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124641.3635959824!2d107.62504837729045!3d12.513334601122216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31723f0237670a81%3A0x6c932eccdbebd47a!2zxJDhuq9rIE1pbCwgxJDhuq9rIE7DtG5nLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1762761329478!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="lien-he" class="bg-secondary-dark text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            
+            <!-- Logo và Slogan -->
+            <div>
+                <h4 class="text-2xl font-extrabold text-primary-green mb-3">TAXI DAKMIL</h4>
+                <p class="text-sm text-gray-400">"Hành trình của bạn, trách nhiệm của chúng tôi."</p>
+            </div>
+
+            <!-- Liên Hệ -->
+            <div>
+                <h4 class="text-xl font-semibold mb-3">Thông Tin Liên Hệ</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li><span class="font-bold">Tổng Đài:</span> <a href="tel:0123456789" class="hover:text-primary-green transition">028 7300 0000</a></li>
+                    <li><span class="font-bold">Email:</span> <a href="mailto:contact@taxidakmil.vn" class="hover:text-primary-green transition">contact@taxidakmil.vn</a></li>
+                    <li><span class="font-bold">Địa chỉ:</span> 123 Đakmil, Daknong</li>
+                </ul>
+            </div>
+
+            <!-- Mạng Xã Hội (Social Media Placeholder) -->
+            <div>
+                <h4 class="text-xl font-semibold mb-3">Theo Dõi Chúng Tôi</h4>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <!-- Facebook Icon -->
+                    <a href="#" class="text-gray-300 hover:text-primary-green transition" aria-label="Facebook">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 5.176 3.784 9.444 8.704 10.245V14.73h-2.92v-2.73h2.92v-2.04c0-2.887 1.76-4.475 4.34-4.475 1.238 0 2.3.09 2.617.126v3.01h-1.78c-1.4 0-1.673.666-1.673 1.642V12h3.333l-.53 2.73h-2.803v7.515C18.216 21.444 22 17.176 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+                    </a>
+                    <!-- Zalo Icon (Placeholder) -->
+                    <a href="#" class="text-gray-300 hover:text-primary-green transition" aria-label="Zalo">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1.8 14.8c-.8.8-2.1.8-2.9 0L6 14.9V7.8c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v7.1c0 1.5-1.2 2.7-2.7 2.7H8.2zm1.8-9.8h-1.6V8.6c0-.3.2-.5.5-.5h.6c.3 0 .5.2.5.5v.6zm3.4 0h-1.6V8.6c0-.3.2-.5.5-.5h.6c.3 0 .5.2.5.5v.6z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-sm text-gray-500 mt-8 pt-4 border-t border-gray-700">
+            &copy; 2025 Taxi Dakmil. by TruongLD.
+        </div>
+    </footer>
+
+    <!-- JavaScript cho Form Submission -->
+    <script>
+        document.getElementById('taxi-booking-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Lấy các giá trị từ form
+            const pickup = document.getElementById('pickup').value;
+            const dropoff = document.getElementById('dropoff').value;
+            const phone = document.getElementById('phone').value;
+
+            // Log thông tin (có thể gửi lên server thực tế)
+            console.log('--- YÊU CẦU ĐẶT XE ---');
+            console.log('Điểm Đón:', pickup);
+            console.log('Điểm Đến:', dropoff);
+            console.log('SĐT:', phone);
+            console.log('-----------------------');
+
+            // Ẩn form và hiển thị thông báo xác nhận
+            const form = document.getElementById('taxi-booking-form');
+            const messageBox = document.getElementById('confirmation-message');
+
+            form.classList.add('hidden');
+            messageBox.classList.remove('hidden');
+
+            // Tự động reset form và ẩn thông báo sau 5 giây (để người dùng có thể đặt tiếp)
+            setTimeout(() => {
+                form.reset();
+                form.classList.remove('hidden');
+                messageBox.classList.add('hidden');
+            }, 5000); 
+        });
+    </script>
+</body>
+</html>

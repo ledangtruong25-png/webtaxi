@@ -1,0 +1,21 @@
+.hero-bg {
+            /* Sử dụng màu xanh lá cây đậm làm nền cho phần Hero */
+            background-color: #00B060;
+            background-image: url("https://placehold.co/1200x800/00A050/ffffff?text=Hình+ảnh+minh+họa+xe+taxi+Sài+Gòn");
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .form-container {
+            backdrop-filter: blur(8px);
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+
+        .size-small  {
+            font-size: 13px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+        }
